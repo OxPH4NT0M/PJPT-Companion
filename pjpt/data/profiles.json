@@ -1,0 +1,29 @@
+{
+  "_comment": "Starter tool profiles for new engagements. {name} is a placeholder you fill in before a run; {target} defaults to the current host. Runs start inside their own run folder, so relative output names land there. Add your own profiles in the Tool Runner.",
+  "profiles": [
+    {
+      "name": "Nmap: host discovery",
+      "command_template": "nmap -sn {target} -oA discovery",
+      "parser": "nmap_xml",
+      "description": "Ping sweep of a range. Live hosts go straight into the host list."
+    },
+    {
+      "name": "Nmap: service scan",
+      "command_template": "nmap -sC -sV -Pn {target} -oA services",
+      "parser": "nmap_xml",
+      "description": "Default scripts and version detection. Hosts and services go into the inventory."
+    },
+    {
+      "name": "Nmap: all TCP ports",
+      "command_template": "nmap -p- -T4 -Pn {target} -oA allports",
+      "parser": "nmap_xml",
+      "description": "Every TCP port. Follow up with a service scan on what it finds."
+    },
+    {
+      "name": "Custom command",
+      "command_template": "{command}",
+      "parser": "none",
+      "description": "Type any command. Every IP in it is still checked against scope before it runs."
+    }
+  ]
+}

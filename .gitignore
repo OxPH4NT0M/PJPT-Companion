@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+.DS_Store
+
+# Engagement data never belongs in the repo
+pjpt-engagements/
+.dev/
+*.db
+*.db-wal
+*.db-shm

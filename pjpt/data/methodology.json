@@ -1,0 +1,287 @@
+{
+  "_comment": "Seed checklist for new engagements. Titles follow the PEH lesson order; edit freely or add items in the app. Existing engagements are not changed when this file changes. 'aliases' help match items to the headings in your notes.",
+  "phases": [
+    {
+      "ord": 0,
+      "name": "Prep",
+      "sections": "03 Notekeeping · 05 Setting Up Our Lab · 14 AD Lab Build",
+      "screen": "Engagement setup",
+      "items": [
+        {
+          "title": "Note template and engagement folder ready",
+          "section": "03 Notekeeping"
+        },
+        {
+          "title": "Kali VM snapshot taken and tools updated",
+          "section": "05 Setting Up Our Lab"
+        },
+        {
+          "title": "Exam VPN connected; interface and attacker IP recorded",
+          "section": "05 Setting Up Our Lab"
+        },
+        {
+          "title": "Scope ranges and exclusions entered",
+          "section": "Engagement setup"
+        },
+        {
+          "title": "Capture hotkey tested",
+          "section": "Engagement setup"
+        },
+        {
+          "title": "Dry run done on the AD lab",
+          "section": "14 AD Lab Build",
+          "aliases": [
+            "Active Directory Lab"
+          ]
+        }
+      ]
+    },
+    {
+      "ord": 1,
+      "name": "Scanning and enumeration",
+      "sections": "09 Scanning & Enumeration · 10 Vulnerability Scanning with Nessus",
+      "screen": "Hosts and services",
+      "items": [
+        {
+          "title": "Scanning with Nmap",
+          "section": "09",
+          "aliases": [
+            "Nmap scanning"
+          ]
+        },
+        {
+          "title": "Enumerating HTTP and HTTPS",
+          "section": "09"
+        },
+        {
+          "title": "Enumerating SMB",
+          "section": "09"
+        },
+        {
+          "title": "Enumerating SSH",
+          "section": "09"
+        },
+        {
+          "title": "Researching potential vulnerabilities",
+          "section": "09",
+          "aliases": [
+            "Research potential vulnerabilities"
+          ]
+        },
+        {
+          "title": "Scanning with Nessus",
+          "section": "10",
+          "aliases": [
+            "Nessus",
+            "Vulnerability Scanning with Nessus"
+          ]
+        }
+      ]
+    },
+    {
+      "ord": 2,
+      "name": "Initial access",
+      "sections": "11 Exploitation Basics · 15 Initial Attack Vectors",
+      "screen": "Accounts and access",
+      "strategy_note": "Initial Internal Attack Strategy",
+      "items": [
+        {
+          "title": "Reverse shells vs bind shells",
+          "section": "11"
+        },
+        {
+          "title": "Staged vs non-staged payloads",
+          "section": "11"
+        },
+        {
+          "title": "Gaining root with Metasploit",
+          "section": "11",
+          "aliases": [
+            "Metasploit SMB attack"
+          ]
+        },
+        {
+          "title": "Manual exploitation",
+          "section": "11"
+        },
+        {
+          "title": "Brute force attacks",
+          "section": "11"
+        },
+        {
+          "title": "Credential stuffing and password spraying",
+          "section": "11"
+        },
+        {
+          "title": "LLMNR poisoning",
+          "section": "15",
+          "mitigation": "LLMNR Poisoning Mitigation"
+        },
+        {
+          "title": "SMB relay",
+          "section": "15",
+          "mitigation": "SMB Relay Attack Defenses"
+        },
+        {
+          "title": "Gaining shell access",
+          "section": "15"
+        },
+        {
+          "title": "IPv6 DNS takeover",
+          "section": "15",
+          "mitigation": "IPv6 Attack Defenses"
+        },
+        {
+          "title": "Passback attacks",
+          "section": "15",
+          "aliases": [
+            "Pass-Back Attack"
+          ]
+        }
+      ],
+      "strategy_aliases": [
+        "Initial Internal Attack Strategy",
+        "Initial attack strategy"
+      ]
+    },
+    {
+      "ord": 3,
+      "name": "Post-compromise enumeration",
+      "sections": "16 Post-Compromise Enumeration",
+      "screen": "Hosts, accounts, attack path",
+      "items": [
+        {
+          "title": "Domain enumeration with ldapdomaindump",
+          "section": "16"
+        },
+        {
+          "title": "Domain enumeration with BloodHound",
+          "section": "16"
+        },
+        {
+          "title": "Domain enumeration with PlumHound",
+          "section": "16"
+        },
+        {
+          "title": "Domain enumeration with PingCastle",
+          "section": "16"
+        }
+      ]
+    },
+    {
+      "ord": 4,
+      "name": "Post-compromise attacks and movement",
+      "sections": "17 Post-Compromise Attacks · 19 Additional AD Attacks",
+      "screen": "Attack path",
+      "strategy_note": "Post-Compromise Attack Strategy",
+      "items": [
+        {
+          "title": "Pass the password / pass the hash",
+          "section": "17",
+          "mitigation": "Pass Attack Mitigations",
+          "aliases": [
+            "Pass the Hash",
+            "Pass the Password"
+          ]
+        },
+        {
+          "title": "Kerberoasting",
+          "section": "17",
+          "mitigation": "Kerberoasting Mitigation"
+        },
+        {
+          "title": "Token impersonation",
+          "section": "17",
+          "mitigation": "Token Impersonation Mitigation"
+        },
+        {
+          "title": "LNK file attacks",
+          "section": "17"
+        },
+        {
+          "title": "GPP / cPassword attacks",
+          "section": "17",
+          "mitigation": "GPP / cPassword Mitigations",
+          "aliases": [
+            "GPP Attacks - cPassword attacks"
+          ]
+        },
+        {
+          "title": "Mimikatz",
+          "section": "17",
+          "aliases": [
+            "Credential dumping with Mimikatz"
+          ]
+        },
+        {
+          "title": "ZeroLogon",
+          "section": "19"
+        },
+        {
+          "title": "PrintNightmare",
+          "section": "19"
+        }
+      ],
+      "strategy_aliases": [
+        "Post-Compromise Attack Strategy",
+        "Attack strategy for internal pentest"
+      ]
+    },
+    {
+      "ord": 5,
+      "name": "Domain compromise",
+      "sections": "18 We've Compromised the Domain",
+      "screen": "Objectives checklist",
+      "strategy_note": "Post-Domain Compromise Attack Strategy",
+      "items": [
+        {
+          "title": "Domain Controller compromised (pass condition)",
+          "section": "Objective"
+        },
+        {
+          "title": "Dumping the NTDS.dit",
+          "section": "18"
+        },
+        {
+          "title": "Golden ticket attacks",
+          "section": "18"
+        },
+        {
+          "title": "Evidence for the DC compromise captured",
+          "section": "Objective"
+        }
+      ],
+      "strategy_aliases": [
+        "Post-Domain Compromise Attack Strategy",
+        "Post-Domain Compromise Actions"
+      ]
+    },
+    {
+      "ord": 6,
+      "name": "Post exploitation",
+      "sections": "21 Post Exploitation",
+      "screen": "Cleanup checklist",
+      "items": [
+        {
+          "title": "File transfers",
+          "section": "21"
+        },
+        {
+          "title": "Maintaining access",
+          "section": "21",
+          "aliases": [
+            "Maintain access"
+          ]
+        },
+        {
+          "title": "Pivoting",
+          "section": "21"
+        },
+        {
+          "title": "Cleaning up",
+          "section": "21"
+        }
+      ]
+    }
+  ]
+}
